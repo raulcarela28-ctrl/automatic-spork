@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Atomic Theory Timeline - Raul Carela</title>
+  <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 40px;
+      background: linear-gradient(135deg, #e0f7fa, #fff);
+      color: #222;
+      position: relative;
+      padding-bottom: 80px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 50px;
+      font-weight: 700;
+      font-size: 2.8rem;
+      color: #0074D9;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    }
+
+    .timeline {
+      border-left: 5px solid #0074D9;
+      margin-left: 20px;
+      padding-left: 30px;
+      max-width: 700px;
+      margin-right: auto;
+    }
+
+    .entry {
+      margin-bottom: 60px;
+      position: relative;
+      overflow: visible;
+    }
+
+    .entry::before {
+      content: "";
+      width: 20px;
+      height: 20px;
+      background-color: #0074D9;
+      border-radius: 50%;
+      position: absolute;
+      left: -42px;
+      top: 8px;
+      box-shadow: 0 0 8px rgba(0, 116, 217, 0.5);
+      transition: background-color 0.3s ease;
+    }
+
+    .entry:hover::before {
+      background-color: #005fa3;
+      box-shadow: 0 0 12px rgba(0, 95, 163, 0.8);
+    }
+
+    .date {
+      font-weight: 700;
+      color: #004080;
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+
+    .scientist {
+      font-size: 1.6rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #002f5f;
+    }
+
+    .description {
+      font-family: 'Indie Flower', cursive;
+      font-size: 1rem;
+      line-height: 1.5;
+      max-width: 700px;
+      color: #333;
+    }
+
+    .description img,
+    .description .anim-model img {
+      margin-top: 20px;
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      border: 3px solid #0074D9;
+      box-shadow: 0 12px 25px rgba(0, 116, 217, 0.25);
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 1.2s ease, transform 1.2s ease;
+      display: block;
+    }
+
+    .description img.visible,
+    .description .anim-model img.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .footer {
+      position: fixed;
+      bottom: 12px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #555;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 8px 0;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+      user-select: none;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <h1>Atomic Theory Timeline</h1>
+
+  <div class="timeline">
+
+    <div class="entry">
+      <div class="date">400 BCE</div>
+      <div class="scientist">Democritus</div>
+      <div class="description">
+        Democritus proposed that all matter is made of small, indivisible particles called "atomos."  
+        This was one of the earliest ideas of atomic theory, emphasizing unchangeable building blocks.  
+        <div class="anim-model">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Atom_model._The_structure_of_the_atom._Static_theory._Series_12_photos.jpg" 
+               alt="Static model for Democritus atom theory" loading="lazy" />
+        </div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="date">1803</div>
+      <div class="scientist">John Dalton</div>
+      <div class="description">
+        Dalton suggested that atoms are solid spheres, unique for each element, and combine in fixed ratios to form compounds.  
+        This laid groundwork for modern chemistry.  
+        <div class="anim-model">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/John_Dalton_by_Charles_Turner.png" 
+               alt="John Dalton" loading="lazy" />
+        </div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="date">1897</div>
+      <div class="scientist">J.J. Thomson</div>
+      <div class="description">
+        Thomson discovered the electron and proposed the “plum pudding” model: atoms are spheres of positive charge with electrons embedded throughout.  
+        This changed the idea of indivisible atoms forever.  
+        <div class="anim-model">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Plum_pudding_model_-_J.J._Thomson.svg/1024px-Plum_pudding_model_-_J.J._Thomson.svg.png" alt="Thomson Plum Pudding model" loading="lazy" />
+        </div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="date">1911</div>
+      <div class="scientist">Ernest Rutherford</div>
+      <div class="description">
+        Rutherford’s gold foil experiment showed atoms have a tiny, dense, positively charged nucleus, with electrons orbiting mostly empty space.  
+        This overturned the plum pudding model.  
+        <div class="anim-model">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Rutherford_model_-_nucleus_electrons_orbit.png" alt="Rutherford model" loading="lazy" />
+        </div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="date">1913</div>
+      <div class="scientist">Niels Bohr</div>
+      <div class="description">
+        Bohr introduced quantized electron orbits—electrons travel in fixed shells and jump between levels emitting light.  
+        This explained atomic emission spectra.  
+        <div class="anim-model">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Bohr_model_of_the_atom.png" alt="Bohr atom model static" loading="lazy" />
+        </div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="date">1926</div>
+      <div class="scientist">Erwin Schrödinger</div>
+      <div class="description">
+        Schrödinger developed the quantum mechanical model where electrons exist as probability clouds rather than fixed orbits.  
+        This revolutionized our understanding of atomic structure.  
+        <div class="anim-model">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Atomic_orbitals.svg" alt="Quantum mechanical electron cloud static" loading="lazy" />
+        </div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="date">1932</div>
+      <div class="scientist">James Chadwick</div>
+      <div class="description">
+        Chadwick discovered the neutron, completing the picture of atomic structure by identifying the neutral particle in the nucleus.  
+        This was crucial for nuclear physics and atomic models.  
+        <div class="anim-model">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/James_Chadwick_1935.jpg" alt="James Chadwick" loading="lazy" />
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">© 2025 Raul Carela - Atomic Theory Timeline</div>
+
+  <script>
+    // Fade-in animation when images scroll into view
+    document.addEventListener('DOMContentLoaded', () => {
+      const imgs = document.querySelectorAll('.description img');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.1 });
+      imgs.forEach(img => observer.observe(img));
+    });
+  </script>
+</body>
+</html>
